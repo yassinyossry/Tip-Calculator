@@ -42,3 +42,13 @@ function SelectPercentage({ tip, onChangePercentage, children}){
     </form>
   )
 }
+
+
+function Output({ bill, userTip, friendTip }){
+  if (!bill) return null;
+  const averageTip = (userTip + friendTip) / 2;
+  const totalTip = (bill * averageTip) / 100;
+  return(
+    <h3>You Pay ${bill + totalTip} (${bill} + ${totalTip} tip)</h3>
+  )
+}
