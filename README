@@ -1,11 +1,11 @@
-# 💰 Tips Calculator
+💰 Tips Calculator
 
 A simple React application for calculating tips based on your rating and your friend’s rating of a service.  
 The app calculates the **average tip percentage** between both users and shows the total amount to pay.
 
 ---
 
-## ✨ Features
+✨ Features
 
 - Enter the total bill amount.
 - Select a tip percentage based on service quality (for you and your friend).
@@ -14,8 +14,10 @@ The app calculates the **average tip percentage** between both users and shows t
 
 ---
 
-## 🛠️ Built With
+🛠️ Built With
 
 - React
 - Plain CSS – For styling.
 - JavaScript (ES6+).
+
+🌐 Live Demo [Tips Calculator — Live Demo](https://tip-calculator-yassinyossry.vercel.app/)
