@@ -1,0 +1,21 @@
+# 💰 Tips Calculator
+
+A simple React application for calculating tips based on your rating and your friend’s rating of a service.  
+The app calculates the **average tip percentage** between both users and shows the total amount to pay.
+
+---
+
+## ✨ Features
+
+- Enter the total bill amount.
+- Select a tip percentage based on service quality (for you and your friend).
+- Automatically calculates the **average tip percentage**.
+- Displays the **total amount** (bill + tip).
+
+---
+
+## 🛠️ Built With
+
+- React
+- Plain CSS – For styling.
+- JavaScript (ES6+).
